@@ -47,7 +47,7 @@ Then copy the path of your g++ release e.g /Applications/ArmGNUToolchain/14.2.re
 
 Then compile with 
 
-`make rom ARM_PREFIX=/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/arm-none-eabi-`
+`make rom ARM_PREFIX=/Applications/xpack-arm-none-eabi-gcc-13.2.1-1.1/arm-none-eabi/bin/arm-none-eabi-`
 
 (or whatever your path is)
 
