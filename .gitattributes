@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+*.py -linguist-detectable
+*.java -linguist-detectable
+*.c -linguist-detectable
+*.sh -linguist-detectable
+*.ld -linguist-detectable
