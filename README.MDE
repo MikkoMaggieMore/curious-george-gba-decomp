@@ -59,6 +59,10 @@ Please help the project out by reviewing the code for anything shitty the ai mig
 
 I plan to try to format the code a little better since it did a really bad job
 
-# Reference
+Right now the code is:
+
+`2,819/2,819 (100%) functions reimplemented` and `0/111 (0%)` files refactored (by a person)
+
+# References
 
 [cx 1]The original ROM contains a list of class names in plain text that gcc left in.
