@@ -61,7 +61,9 @@ I plan to try to format the code a little better since it did a really bad job
 
 Right now the code is:
 
-`2,819/2,819 (100%) functions reimplemented` and `0/111 (0%)` files refactored (by a person)
+`2,819/2,819 (100%) functions reimplemented` and 
+
+`0/111 (0%) files refactored (by a person)`
 
 # References
 
