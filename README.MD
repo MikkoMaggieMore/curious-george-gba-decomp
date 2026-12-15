@@ -43,7 +43,7 @@ Type into your terminal
 
 Get a ROM of the USA copy of Curious George GBA. It can only be the USA copy. Copy it to the /baserom/ folder
 
-Then copy the path of your g++ release e.g /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/ and then append "arm-none-eabi-"
+Then copy the path of your g++ release e.g /Applications/xpack-arm-none-eabi-gcc-13.2.1-1.1/arm-none-eabi/bin/ and then append "arm-none-eabi-"
 
 Then compile with 
 
