@@ -53,6 +53,12 @@ Then compile with
 
 The built ROM will be in /build/
 
+# Contributing
+
+Please help the project out by reviewing the code for anything shitty the ai might have done and create pull requests that fix it.
+
+I plan to try to format the code a little better since it did a really bad job
+
 # Reference
 
 <a id="ref1"></a>1. <sup>[^](#ref1-back)</sup> The original ROM contains a list of class names in plain text that gcc left in.
