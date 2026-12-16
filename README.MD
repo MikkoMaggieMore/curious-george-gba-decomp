@@ -19,6 +19,8 @@ Right now it's (at least almost) in a fully playable state, I was able to get to
 
 You will need arm-none-eabi-g++. I recommend getting them from here: https://github.com/xpack-dev-tools/arm-none-eabi-gcc-xpack/releases/tag/v13.2.1-1.1
 
+(It would technically be more accurate to use an old version of gcc, but for right now v13 gets the job done)
+
 Quick downloads:
 
 > [darwin arm64 (macos apple silicon) (confirmed)](https://github.com/xpack-dev-tools/arm-none-eabi-gcc-xpack/releases/download/v13.2.1-1.1/xpack-arm-none-eabi-gcc-13.2.1-1.1-darwin-arm64.tar.gz)
