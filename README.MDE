@@ -41,6 +41,8 @@ Type into your terminal
 
 `cd curious-george-gba-decomp`
 
+It's already risky enough having functionally identical source code to Curious George, but for now there's no way to compile new assets aside from code into the game with the provided tools. I don't give a fuck where you find the rom (The copyright owners also probably don't have time for this).
+
 Get a ROM of the USA copy of Curious George GBA. It can only be the USA copy. Copy it to the /baserom/ folder
 
 Then copy the path of your g++ release e.g /Applications/xpack-arm-none-eabi-gcc-13.2.1-1.1/arm-none-eabi/bin/ and then append "arm-none-eabi-"
