@@ -1,3 +1,7 @@
+# Notice:
+
+I may rewrite this whole thing if I gain interest again, if you want to help, contact me at maggiebite236@gmail.com
+
 # Decompiled "source code" from Curious George (GBA)
 
 Contains source that compiles into Curious George GBA
