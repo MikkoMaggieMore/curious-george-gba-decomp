@@ -2,6 +2,8 @@
 
 I may rewrite this whole thing if I gain interest again, if you want to help, contact me at maggiebite236@gmail.com
 
+This mainly only exists to help me understand how the game works.
+
 # Decompiled "source code" from Curious George (GBA)
 
 Contains source that compiles into Curious George GBA
